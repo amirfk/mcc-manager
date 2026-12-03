@@ -1,4 +1,16 @@
 node_modules/
 .env
+.env.*
 .netlify/
 data/
+__pycache__/
+
+# Large media and client deliverables: keep on disk, never commit
+*.mp4
+*.pptx
+*.pdf
+Kings Dental - Periapical Surgery Course/clips/
+Kings Dental - Periapical Surgery Course/backups/
+
+# Claude Code personal settings (project settings.json IS committed)
+.claude/settings.local.json

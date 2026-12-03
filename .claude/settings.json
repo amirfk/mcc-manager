@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./data/wordpress-credential.xml)",
+      "Read(./.env)",
+      "Read(./.env.*)"
+    ],
+    "ask": [
+      "Bash(git push:*)",
+      "Bash(git commit:*)",
+      "Bash(netlify deploy:*)",
+      "Bash(supabase secrets:*)",
+      "PowerShell(git push:*)",
+      "PowerShell(netlify deploy:*)"
+    ]
+  }
+}
